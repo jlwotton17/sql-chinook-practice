@@ -21,7 +21,3 @@ El archivo [`chinook-queries.sql`](./chinook-queries.sql) incluye 9 ejercicios, 
 ## Herramienta usada
 
 DB Browser for SQLite, sobre el archivo `Chinook_Sqlite.sqlite`.
-
-## Notas
-
-Cada query resuelve una pregunta concreta que un Data Analyst podría necesitar responder en un contexto real: segmentación de clientes, rendimiento por categoría, rankings comparativos y clasificación de transacciones.
